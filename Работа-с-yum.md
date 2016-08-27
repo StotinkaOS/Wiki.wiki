@@ -63,7 +63,9 @@ URL         : http://httpd.apache.org/
 
 ### Инсталиране на пакет директно от интернет (ftp, http)
 
+```
 # yum install http://www.stotinkaos.net/stotinkaOS/repo/7/x86_64/foo-1.0-1.x86_64.rpm
+```
 
 ### Инсталиране на пакет от забранено хранили-ще
 
