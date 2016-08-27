@@ -1,6 +1,8 @@
 [[https://raw.githubusercontent.com/StotinkaOS/Wiki/master/images/sidebar/help.png | height = 24px]] **Често задавани въпроси**
 * [[FAQ]]
 
+---
+
 [[https://raw.githubusercontent.com/StotinkaOS/Wiki/master/images/sidebar/anaconda.png | height = 24px]] **Инсталиране**
 * [[Проверяване на iso образа]]
 * [[Създаване на стартираща usb флаш памет (флашка) от Windows среда]]
@@ -10,12 +12,16 @@
 * [[Инсталиране на StotinkaOS 7.x]]
 * [[Инсталиране на StotinkaOS 6.x]]
 
+---
+
 [[https://raw.githubusercontent.com/StotinkaOS/Wiki/master/images/sidebar/gnome-terminal.png | height = 24px]] **Първи стъпки в терминала за команди**
 * [[Общи команди]] 
 * [[Потребители и Групи]]
 * [[Права за файлове]]
 * [[Firewalld]]
 * [[Systemd]]
+
+---
 
 [[https://raw.githubusercontent.com/StotinkaOS/Wiki/master/images/sidebar/desktop-environment-gnome.png | height = 24px]] **Първи стъпки в графична среда**
 * [[Достъпност]]
@@ -25,6 +31,8 @@
 * [[Емулация на Windows]]
 * [[Отдалечен достъп]]
 * [[Firewalld и SELinux]]
+
+---
 
 [[https://raw.githubusercontent.com/StotinkaOS/Wiki/master/images/sidebar/package-x-generic.png | height = 24px]] **Управление на пакети**
 * [[Работа с rpm]]
@@ -39,15 +47,21 @@
 * [[Yumex (Yum Extender)]]
 * [[Gnome Software]]
 
+---
+
 [[https://raw.githubusercontent.com/StotinkaOS/Wiki/master/images/sidebar/gnome-system.png | height = 24px]] **Хардуер**
 * [[Принтери]]
 * [[Мрежа]]
 * [[Лаптопи]]
 * [[Видео драйвери]]
 
+---
+
 **StotinkaOS Инструменти**
 * [[sOS Easy Install]]
 * [[sosinfo]]
+
+---
 
 **Разни**
 * [[История]]
