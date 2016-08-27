@@ -1,5 +1,5 @@
-[[https://raw.githubusercontent.com/StotinkaOS/Wiki/master/images/sidebar/help.png | height = 24px]] **Често задавани въпроси**
-* [[FAQ]]
+[[https://raw.githubusercontent.com/StotinkaOS/Wiki/master/images/sidebar/help.png | height = 24px]] **FAQ**
+* [[Често задавани въпроси]]
 
 ---
 
