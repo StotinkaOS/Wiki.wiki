@@ -1,0 +1,18 @@
+Java
+----
+
+StotinkaOS идва с предварително инсталиран [IcedTea-Web](http://icedtea.classpath.org/wiki/IcedTea-Web), който предлага отворен код Java браузър работещ под Firefox и някои други модерни браузъри, без никакви допълнителни настройки .
+
+Adobe Flash player
+------
+
+StotinkaOS разполага с предварително инсталиран и конфигуриран Adobe Flash плеър (версия 11.x), което означава ,че flash би трябвало да работи при разглеждане на страници .
+
+Може да промените част от настройките за работа на Flash от меню **Програми -> Разни -> Adobe Flash Player** .
+
+![flash settigns](https://raw.githubusercontent.com/StotinkaOS/Wiki/master/images/flash-settings.png)
+
+- [Storage](http://help.adobe.com/en_US/FlashPlayer/LSM/WS6aa5ec234ff3f285139dc56112e3786b68c-7fff.html) контролира начина, по който уеб сайтовете да използват локално съхранение на оперативна информация.
+- [Camera and Mic](http://help.adobe.com/en_US/FlashPlayer/LSM/WS6aa5ec234ff3f285139dc56112e3786b68c-7ff8.html) контролира начина, по който уеб сайтовете могат да използват камерата и микрофона на компютъра.
+- [Playback](http://help.adobe.com/en_US/FlashPlayer/LSM/WS6aa5ec234ff3f285139dc56112e3786b68c-7ff5.html) контроли използване на пиъринг мрежа от уеб сайтовете .
+- [Advanced](http://help.adobe.com/en_US/FlashPlayer/LSM/WS6aa5ec234ff3f285139dc56112e3786b68c-7ff0.html) контролира как да се обработват данни на браузъра, като обновяване, надеждни местоположения и защитено съдържание.
