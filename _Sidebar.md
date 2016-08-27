@@ -49,7 +49,7 @@
 
 ---
 
-[[https://raw.githubusercontent.com/StotinkaOS/Wiki/master/images/sidebar/gnome-system.png | height = 24px]] **Хардуер**
+[[https://raw.githubusercontent.com/StotinkaOS/Wiki/master/images/sidebar/cs-cat-hardware.png | height = 24px]] **Хардуер**
 * [[Принтери]]
 * [[Мрежа]]
 * [[Лаптопи]]
@@ -57,13 +57,13 @@
 
 ---
 
-**StotinkaOS Инструменти**
+[[https://raw.githubusercontent.com/StotinkaOS/Wiki/master/images/sidebar/gnome-system.png | height = 24px]] **StotinkaOS Инструменти**
 * [[sOS Easy Install]]
 * [[sosinfo]]
 
 ---
 
-**Разни**
+[[https://raw.githubusercontent.com/StotinkaOS/Wiki/master/images/sidebar/gnome-other.png | height = 24px]] **Разни**
 * [[История]]
 * [[Линкове]]
 * [[Срещи]]
