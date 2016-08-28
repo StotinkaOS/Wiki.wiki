@@ -16,7 +16,7 @@
 
 [[https://raw.githubusercontent.com/StotinkaOS/Wiki/master/images/sidebar/gnome-terminal.png | height = 16px]] **Първи стъпки в терминала за команди**
 * [[Общи команди]] 
-* [[Потребители и Групи]]
+* [[Потребители и групи]]
 * [[Права за файлове]]
 * [[Firewalld]]
 * [[Systemd]]
