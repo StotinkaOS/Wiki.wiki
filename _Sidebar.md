@@ -1,9 +1,9 @@
-[[https://raw.githubusercontent.com/StotinkaOS/Wiki/master/images/sidebar/help.png | height = 24px]] **FAQ**
+[[https://raw.githubusercontent.com/StotinkaOS/Wiki/master/images/sidebar/help.png | height = 16px]] **FAQ**
 * [[Често задавани въпроси]]
 
 ---
 
-[[https://raw.githubusercontent.com/StotinkaOS/Wiki/master/images/sidebar/anaconda.png | height = 24px]] **Инсталиране**
+[[https://raw.githubusercontent.com/StotinkaOS/Wiki/master/images/sidebar/anaconda.png | height = 16px]] **Инсталиране**
 * [[Проверяване на iso образа]]
 * [[Създаване на стартираща usb флаш памет (флашка) от Windows среда]]
 * [[Създаване на стартираща usb флаш памет (флашка) от Linux среда]]
@@ -14,7 +14,7 @@
 
 ---
 
-[[https://raw.githubusercontent.com/StotinkaOS/Wiki/master/images/sidebar/gnome-terminal.png | height = 24px]] **Първи стъпки в терминала за команди**
+[[https://raw.githubusercontent.com/StotinkaOS/Wiki/master/images/sidebar/gnome-terminal.png | height = 16px]] **Първи стъпки в терминала за команди**
 * [[Общи команди]] 
 * [[Потребители и Групи]]
 * [[Права за файлове]]
@@ -23,7 +23,7 @@
 
 ---
 
-[[https://raw.githubusercontent.com/StotinkaOS/Wiki/master/images/sidebar/desktop-environment-gnome.png | height = 24px]] **Първи стъпки в графична среда**
+[[https://raw.githubusercontent.com/StotinkaOS/Wiki/master/images/sidebar/desktop-environment-gnome.png | height = 16px]] **Първи стъпки в графична среда**
 * [[Достъпност]]
 * [[Инсталиране на потребителски шрифтове]] 
 * [[Java и Flash]]
@@ -34,7 +34,7 @@
 
 ---
 
-[[https://raw.githubusercontent.com/StotinkaOS/Wiki/master/images/sidebar/package-x-generic.png | height = 24px]] **Управление на пакети**
+[[https://raw.githubusercontent.com/StotinkaOS/Wiki/master/images/sidebar/package-x-generic.png | height = 16px]] **Управление на пакети**
 * [[Работа с rpm]]
 * [[Работа с yum]]
 * [[Управление на хранилища]]
@@ -49,7 +49,7 @@
 
 ---
 
-[[https://raw.githubusercontent.com/StotinkaOS/Wiki/master/images/sidebar/cs-cat-hardware.png | height = 24px]] **Хардуер**
+[[https://raw.githubusercontent.com/StotinkaOS/Wiki/master/images/sidebar/cs-cat-hardware.png | height = 16px]] **Хардуер**
 * [[Принтери]]
 * [[Мрежа]]
 * [[Лаптопи]]
@@ -57,13 +57,13 @@
 
 ---
 
-[[https://raw.githubusercontent.com/StotinkaOS/Wiki/master/images/sidebar/gnome-system.png | height = 24px]] **StotinkaOS Инструменти**
+[[https://raw.githubusercontent.com/StotinkaOS/Wiki/master/images/sidebar/gnome-system.png | height = 16px]] **StotinkaOS Инструменти**
 * [[sOS Easy Install]]
 * [[sosinfo]]
 
 ---
 
-[[https://raw.githubusercontent.com/StotinkaOS/Wiki/master/images/sidebar/gnome-other.png | height = 24px]] **Разни**
+[[https://raw.githubusercontent.com/StotinkaOS/Wiki/master/images/sidebar/gnome-other.png | height = 16px]] **Разни**
 * [[История]]
 * [[Линкове]]
 * [[Срещи]]
