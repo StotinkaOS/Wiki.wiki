@@ -44,8 +44,8 @@
 * [[Добавяне на GPG ключ към RPM пакет]] 
 * [[Добавяне на yum приоритети]]
 * [[Трикове]]
-* [[Yumex (Yum Extender)]]
-* [[Gnome Software]]
+* [[Yumex (Yum Extender)]] **--gui--**
+* [[Gnome Software]] **--gui--**
 
 ---
 
