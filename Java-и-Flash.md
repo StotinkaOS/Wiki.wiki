@@ -3,6 +3,8 @@ Java
 
 StotinkaOS идва с предварително инсталиран [IcedTea-Web](http://icedtea.classpath.org/wiki/IcedTea-Web), който предлага отворен код Java браузър работещ под Firefox и някои други модерни браузъри, без никакви допълнителни настройки .
 
+---
+
 Adobe Flash player
 ------
 
