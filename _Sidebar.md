@@ -32,7 +32,6 @@
 * [[Настройка на потребители и групи]]
 * [[Емулация на Windows]]
 * [[Отдалечен достъп]]
-* [[Firewalld и SELinux]]
 
 ---
 
@@ -58,6 +57,12 @@
 * [[Видео драйвери]]
 
 ---
+
+[[https://raw.githubusercontent.com/StotinkaOS/Wiki/master/images/sidebar/security-high.png | height = 16px]] **Сигурност**
+* [[Anti-Virus]]
+* [[Криптиране]]
+* [[Защитна среда]]
+* [[SELinux]]
 
 [[https://raw.githubusercontent.com/StotinkaOS/Wiki/master/images/sidebar/gnome-system.png | height = 16px]] **StotinkaOS Инструменти**
 * [[sOS Easy Install]]
