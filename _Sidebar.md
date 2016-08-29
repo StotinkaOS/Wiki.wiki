@@ -64,6 +64,8 @@
 * [[Защитна среда]]
 * [[SELinux]]
 
+---
+
 [[https://raw.githubusercontent.com/StotinkaOS/Wiki/master/images/sidebar/gnome-system.png | height = 16px]] **StotinkaOS Инструменти**
 * [[sOS Easy Install]]
 * [[sosinfo]]
