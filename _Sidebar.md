@@ -54,7 +54,7 @@
 [[https://raw.githubusercontent.com/StotinkaOS/Wiki/master/images/sidebar/cs-cat-hardware.png | height = 16px]] **Хардуер**
 * [[Принтери]]
 * [[Мрежа]]
-* [[Лаптопи]]
+* [[Лаптоп & Десктоп]]
 * [[Видео драйвери]]
 
 ---
