@@ -60,7 +60,7 @@
 [[https://raw.githubusercontent.com/StotinkaOS/Wiki/master/images/sidebar/security-high.png | height = 16px]] **Сигурност**
 * [[Anti-Virus]]
 * [[Криптиране]]
-* [[Защитна среда]]
+* [[Защитна стена]]
 * [[SELinux]]
 
 ---
