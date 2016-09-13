@@ -73,6 +73,7 @@
 ---
 
 [[https://raw.githubusercontent.com/StotinkaOS/Wiki/master/images/sidebar/gnome-other.png | height = 16px]] **Разни**
+* [[Бранд]]
 * [[История]]
 * [[Линкове]]
 * [[Срещи]]
