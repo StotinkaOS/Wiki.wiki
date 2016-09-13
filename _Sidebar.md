@@ -49,6 +49,12 @@
 
 ---
 
+[[https://raw.githubusercontent.com/StotinkaOS/Wiki/master/images/sidebar/software-center.png | height = 16px]] **Приложения**
+* [[Приложения]]
+* [[Еквиваленти на Windows]]
+
+---
+
 [[https://raw.githubusercontent.com/StotinkaOS/Wiki/master/images/sidebar/cs-cat-hardware.png | height = 16px]] **Хардуер**
 * [[Принтери]]
 * [[Мрежа]]
