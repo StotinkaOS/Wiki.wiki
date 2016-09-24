@@ -6,7 +6,7 @@
 |----------|:-------------:|------:|
 | Интернет браузър | Internet Explorer, Edge | [firefox](https://www.mozilla.org/en-US/firefox/new/) , [google-chrome](https://www.google.com/chrome/) , [chromium](https://www.chromium.org/) , [opera](http://www.opera.com/) , [midori](http://midori-browser.org/) |
 | Чат и комуникация | Skype, MSN Messenger, mIRC | [skype](https://www.skype.com/en/) , [pidgin](https://www.pidgin.im/) , [empathy](https://wiki.gnome.org/action/show/Apps/Empathy?action=show&redirect=Empathy) , [xchat](http://xchat.org/) , [weechat](https://weechat.org/) , [irssi](https://irssi.org/) ... |
-| Клиенти за електронна поща | Outlook Express  | evolution , thunderbird , sylpheed , mutt |
+| Клиенти за електронна поща | Outlook Express  | [evolution](https://wiki.gnome.org/Apps/Evolution) , [thunderbird](https://www.mozilla.org/en-US/thunderbird/) , [sylpheed](http://sylpheed.sraoss.jp/en/) , [mutt](http://www.mutt.org/) |
 | Мениджъри за сваляния | FlashGet | aria2 , uget , wget |
 | FTP клиенти | FileZilla | filezilla , lftp ... |
 | Торент клиенти | Utorrent, BitComet | transmission-gtk , deluge , ktorrent | 
