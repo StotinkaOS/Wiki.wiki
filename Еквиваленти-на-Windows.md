@@ -12,3 +12,17 @@
 | Торент клиенти | Utorrent, BitComet | [transmission](https://transmissionbt.com/) , [deluge](http://deluge-torrent.org/) , [ktorrent](https://www.kde.org/applications/internet/ktorrent/) | 
 | Споделяне на работния плот | UltraVNC, RealVNC, Remote Desktop , TeamViewer | [vinagre](https://wiki.gnome.org/Apps/Vinagre) , [teamviewer](https://www.teamviewer.com/en/) , [rdesktop](http://www.rdesktop.org/), [tigervnc](http://tigervnc.org/) , [x11vnc](http://www.karlrunge.com/x11vnc/) |
 | SSH клиенти | Putty, SmarTTY, cygwin + ssh | [openssh](http://www.openssh.com/) , [gnome-connection-manager](http://kuthulu.com/gcm/) |   
+
+# Офис и продуктивност
+
+| Описание   |      Windows      |  StotinkaOS |
+|----------|:-------------:|------:|
+| Офис приложения | MS Office | libreoffice |
+| Обработване на текст | MS Word | libreoffice-writer , calligra-words , scribus |
+| Текстови редактори | Notepad, Wordpad, TheGun, EditPlus, SciTE | gedit , leafpad , kate , vim , emacs , nano , geany , bluefish , notepadqq | 
+| Финансов мениджмънт | Quicken, Microsoft Money, TurboTax | gnucash , kmymoney | 
+| Запис на CD/DVD | Easy CD Creator, Nero Burning ROM | brasero , k3b , wodim , asunder |
+| LaTeX IDE | WinEdt, TeXnicCenter | lyx , texmaker |
+| Синхронизиране на файлове | WinMerge, SyncToy | meld , rsync |
+| Архиватори |  7-Zip, Winzip, Winrar | ark , file-roller , xarchiver , engrampa |
+| ISO монтиране | Daemon Tools | furiusisomount |
