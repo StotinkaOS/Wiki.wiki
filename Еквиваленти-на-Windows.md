@@ -36,3 +36,12 @@
 | Видео редактиране | Windows Movie Maker, Adobe Premiere Elements, Multiquence | [avidemux](http://avidemux.sourceforge.net/) , [openshot](http://www.openshot.org/) |
 | Миксиране на музика - DJ'ing | Traktor , VirtualDJ , Mixxx | [mixxx](http://www.mixxx.org/) |
 | Аудио обработка | Audacity, Cubase, CoolEdit, GoldWave,Cakewalk/Sonar | [audacity](http://www.audacityteam.org/) |
+
+# Графика
+
+| Описание   |      Windows      |  StotinkaOS |
+|----------|:-------------:|------:|
+| Графични редактори | Adobe Photoshop, Adobe Illustrator , Corel Draw , 3D Max | [gimp](https://www.gimp.org/) , [inkscape](https://inkscape.org/en/) , [blender](https://www.blender.org/) |
+| Фотография | Adobe Photoshop Lightroom | [darktable](http://www.darktable.org/) |
+| Преглед на снимки |  Irfanview, ACDSee | [eog](https://wiki.gnome.org/Apps/EyeOfGnome) , [shotwell](https://wiki.gnome.org/Apps/Shotwell) , [viewnior](http://siyanpanayotov.com/project/viewnior/) , [gpicview](http://lxde.sourceforge.net/gpicview/) ... |
+
