@@ -31,8 +31,8 @@
 
 | Описание   |      Windows      |  StotinkaOS |
 |----------|:-------------:|------:|
-| Аудио плеър | Winamp ,  Windows Media Player, iTunes | rhythmbox , amarok , audacious , xmms , clementine |
-| Видео плеър |  Windows Media Player , GOM Player , BSplayer, PowerDVD | totem , vlc , smplayer , mplayer-gui |
-| Видео редактиране | Windows Movie Maker, Adobe Premiere Elements, Multiquence | avidemux , openshot |
-| Миксиране на музика - DJ'ing | Traktor , VirtualDJ , Mixxx | mixxx |
-| Аудио обработка | Audacity, Cubase, CoolEdit, GoldWave,Cakewalk/Sonar | audacity |
+| Аудио плеър | Winamp ,  Windows Media Player, iTunes | [rhythmbox](https://wiki.gnome.org/Apps/Rhythmbox) , [amarok](https://amarok.kde.org/) , [audacious](http://audacious-media-player.org/) , [xmms](http://www.xmms.org/) , [clementine](https://www.clementine-player.org/) |
+| Видео плеър |  Windows Media Player , GOM Player , BSplayer, PowerDVD | [totem](https://wiki.gnome.org/Apps/Videos) , [vlc](http://www.videolan.org/vlc/index.html) , [smplayer](http://smplayer.sourceforge.net/) , [mplayer-gui](http://www.mplayerhq.hu/design7/news.html) |
+| Видео редактиране | Windows Movie Maker, Adobe Premiere Elements, Multiquence | [avidemux](http://avidemux.sourceforge.net/) , [openshot](http://www.openshot.org/) |
+| Миксиране на музика - DJ'ing | Traktor , VirtualDJ , Mixxx | [mixxx](http://www.mixxx.org/) |
+| Аудио обработка | Audacity, Cubase, CoolEdit, GoldWave,Cakewalk/Sonar | [audacity](http://www.audacityteam.org/) |
