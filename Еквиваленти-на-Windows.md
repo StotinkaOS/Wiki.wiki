@@ -1,6 +1,6 @@
 Списък на програми налични в StotinkaOS 7, които са еквиваленти на тези за Windows .
 
-# Интернет приложения
+# Интернет
 
 | Описание   |      Windows      |  StotinkaOS |
 |----------|:-------------:|------:|
@@ -26,3 +26,13 @@
 | Синхронизиране/Сливане на файлове | WinMerge, SyncToy | [meld](http://meldmerge.org/) , [kdiff3](http://kdiff3.sourceforge.net/) , [kdesdk-kompare](https://www.kde.org/applications/development/kompare/) , [diffutils](https://www.gnu.org/software/diffutils/)  |
 | Архиватори |  7-Zip, Winzip, Winrar | [ark](https://www.kde.org/applications/utilities/ark/) , [file-roller](http://fileroller.sourceforge.net/) , [xarchiver](http://xarchiver.sourceforge.net/) , [engrampa](https://github.com/mate-desktop/engrampa) |
 | ISO монтиране | Daemon Tools | [furiusisomount](https://launchpad.net/furiusisomount) |
+
+# Мултимедийни
+
+| Описание   |      Windows      |  StotinkaOS |
+|----------|:-------------:|------:|
+| Аудио плеър | Winamp ,  Windows Media Player, iTunes | rhythmbox , amarok , audacious , xmms , clementine |
+| Видео плеър |  Windows Media Player , GOM Player , BSplayer, PowerDVD | totem , vlc , smplayer , mplayer-gui |
+| Видео редактиране | Windows Movie Maker, Adobe Premiere Elements, Multiquence | avidemux , openshot |
+| Миксиране на музика - DJ'ing | Traktor , VirtualDJ , Mixxx | mixxx |
+| Аудио обработка | Audacity, Cubase, CoolEdit, GoldWave,Cakewalk/Sonar | audacity |
