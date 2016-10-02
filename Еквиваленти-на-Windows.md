@@ -1,5 +1,13 @@
 Списък на програми налични в StotinkaOS 7, които са еквиваленти на тези за Windows .
 
+# Системни
+
+| Описание   |      Windows      |  StotinkaOS |
+|----------|:-------------:|------:|
+| Файлов мениджър | Windows Explorer | nautilus , dolphin , nemo , thunar , pcmanfm , ranger |
+| Премахване и инсталиране на програми | Programs and Features | yumex , gnome-software , yum , rpm |
+| Управление на задачи | Task Manager | gnome-system-monitor , xfce4-taskmanager , |
+
 # Интернет
 
 | Описание   |      Windows      |  StotinkaOS |
