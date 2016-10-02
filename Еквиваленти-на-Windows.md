@@ -4,9 +4,9 @@
 
 | Описание   |      Windows      |  StotinkaOS |
 |----------|:-------------:|------:|
-| Файлов мениджър | Windows Explorer | nautilus , dolphin , nemo , thunar , pcmanfm , ranger |
-| Премахване и инсталиране на програми | Programs and Features | yumex , gnome-software , yum , rpm |
-| Управление на задачи | Task Manager | gnome-system-monitor , xfce4-taskmanager , |
+| Файлов мениджър | Windows Explorer | [nautilus](https://wiki.gnome.org/action/show/Apps/Nautilus?action=show&redirect=Nautilus) , [dolphin](https://www.kde.org/applications/system/dolphin/) , [nemo](https://en.wikipedia.org/wiki/Nemo_%28file_manager%29) , [thunar](http://docs.xfce.org/xfce/thunar/start) , [pcmanfm](https://wiki.lxde.org/en/PCManFM) , [mc](http://www.midnight-commander.org/) |
+| Премахване и инсталиране на програми | Programs and Features | [yumex](http://www.yumex.dk/) , [gnome-software](https://wiki.gnome.org/Apps/Software) , [yum](http://yum.baseurl.org/) , [rpm](http://www.rpm.org/) |
+| Управление на задачи | Task Manager | [gnome-system-monitor](https://wiki.gnome.org/Apps/SystemMonitor) , [xfce4-taskmanager](http://goodies.xfce.org/projects/applications/xfce4-taskmanager) , [lxtask](https://wiki.lxde.org/en/LXTask) |
 
 # Интернет
 
