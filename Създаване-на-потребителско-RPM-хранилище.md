@@ -67,5 +67,5 @@ enabled=1
 ```
 # yum clean all
 # yum repolist
-# yum install <име на пакет>
+# yum install <име на пакет от нашето хранилище>
 ```
