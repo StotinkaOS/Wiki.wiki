@@ -27,6 +27,7 @@
 |----------|:-------------:|------:|
 | Офис приложения | MS Office | [libreoffice](https://www.libreoffice.org/download/libreoffice-fresh/) |
 | Обработване на текст | MS Word | [libreoffice-writer](https://www.libreoffice.org/discover/writer/) , [calligra-words](https://www.calligra.org/words/) , [scribus](https://www.scribus.net/) |
+| Преглед на PDF файлове | Adobe Reader | [evince](https://wiki.gnome.org/Apps/Evince) , [mupdf](http://mupdf.com/) , [qpdfview](https://launchpad.net/qpdfview) |
 | Текстови редактори | Notepad, Wordpad, TheGun, EditPlus, SciTE | [gedit](https://wiki.gnome.org/Apps/Gedit) , [leafpad](http://tarot.freeshell.org/leafpad/) , [kate](https://kate-editor.org/) , [vim](http://www.vim.org/) , [emacs](https://www.gnu.org/software/emacs/) , [nano](https://www.nano-editor.org/) , [geany](https://www.geany.org/) , [bluefish](http://bluefish.openoffice.nl/index.html) , [notepadqq](http://notepadqq.altervista.org/wp/) | 
 | Финансов мениджмънт | Quicken, Microsoft Money, TurboTax | [gnucash](https://www.gnucash.org/) , [kmymoney](https://kmymoney.org/) | 
 | Запис на CD/DVD | Easy CD Creator, Nero Burning ROM | [brasero](https://wiki.gnome.org/Apps/Brasero) , [k3b](http://k3b.plainblack.com/) , [wodim](http://www.cdrkit.org/) , [asunder](http://littlesvr.ca/asunder/) |
