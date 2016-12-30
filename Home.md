@@ -1,4 +1,4 @@
-![sos logo](https://raw.githubusercontent.com/StotinkaOS/Wiki/master/images/stotinkaos-logo.png)
+![sos logo](https://raw.githubusercontent.com/StotinkaOS/Wiki/master/images/stotinkaos-new-logo.png)
 
 Добре дошли на stotinkaOS Уики!
 -----------------------------
