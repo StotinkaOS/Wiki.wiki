@@ -20,11 +20,11 @@ Index
 Като пример:
 
 ```
-$ sha256sum stotinkaOS-7.2.1511-LiveCD.iso
-0f9d2bc2e52d96d8ff335327aa18428b985dc222472b8e92ba423d1a9a5e527c  stotinkaOS-7.2.1511-LiveCD.iso
+$ sha256sum StotinkaOS-7.3.1611-LiveGNOME.iso
+8d50eb02ef9ae4dbf8739a8c66a73d6a382c590825d9663b00cc9bb06dee745d  StotinkaOS-7.3.1611-LiveGNOME.iso
 ```
 
-За да проверите контролните суми на iso файловете за StotinkaOS , е нужно да сравнете изходната сума със сумата на предоставения *.txt файла, в случая [stotinkaOS-7.2.1511-LiveCD.iso.sha256sum.txt](http://www.stotinkaos.net/stotinkaOS/ISO/stotinkaOS-7.2.1511-LiveCD.iso.sha256sum.txt) файл . 
+За да проверите контролните суми на iso файловете за StotinkaOS , е нужно да сравнете изходната сума със сумата на предоставения *.txt файла, в случая [ StotinkaOS-7.3.1611-LiveGNOME.iso.sha256sum](https://www.stotinkaos.net/stotinkaOS/ISO/StotinkaOS-7.3.1611-LiveGNOME.iso.sha256sum.txt) файл . 
 
 
 От Windows среда
