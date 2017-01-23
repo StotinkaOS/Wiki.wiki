@@ -8,9 +8,9 @@ StotinkaOS идва с предварително инсталиран [IcedTea-
 Adobe Flash player
 ------
 
-StotinkaOS разполага с предварително инсталиран и конфигуриран Adobe Flash плеър (версия 11.x), което означава ,че flash би трябвало да работи при разглеждане на страници .
+От версия 7.3 Adobe Flash не идва инсталиран по подразбиране, но може да бъде инсталиран от [sos-easy-install](https://github.com/StotinkaOS/Wiki/wiki/sOS-Easy-Install) .
 
-Може да промените част от настройките за работа на Flash от меню **Програми -> Разни -> Adobe Flash Player** .
+След инсталиране може да промените част от настройките за работа на Flash от меню **Програми -> Разни -> Adobe Flash Player** .
 
 ![flash settigns](https://raw.githubusercontent.com/StotinkaOS/Wiki/master/images/flash-settings.png)
 
