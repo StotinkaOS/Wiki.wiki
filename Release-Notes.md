@@ -1,1 +1,2 @@
+- [[StotinkaOS 7.3]]
 - [[StotinkaOS 6.8]]
